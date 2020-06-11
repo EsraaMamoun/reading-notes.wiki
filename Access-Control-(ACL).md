@@ -1,5 +1,3 @@
-## Access Control (ACL)
-
 * In some systems there is what is called Role-Based Access Control, Role, sort of is what you do your function perhaps that may learn what kind of files you can access if your human resources or payroll, or you are in the different department, the set files you can access would depend on what your role in the organization is. So there is role-based access control or RBAC that is implemented, it's a little different. 
 
 `User --> Role --> Rights`
